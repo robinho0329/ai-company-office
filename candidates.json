@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:27:51+09:00",
+  "generated": "2026-12-18T11:38:27+09:00",
   "scanned_repos": [
     "EPL-scouting-report-dashboard-project",
     "H-M-data-analysis",
@@ -52,7 +52,7 @@
       "A": [
         {
           "label": "EPL-scouting-report-dashboard-project 재개 여부 결정",
-          "note": "근거: 마지막 커밋 2026-08-19 — 119일 멈춤",
+          "note": "근거: 마지막 커밋 2026-08-19 — 120일 멈춤",
           "question": "이 저장소를 계속 갈 것인가, 아카이브할 것인가",
           "tags": "저장소 상태",
           "source": "git log -1 (76e92f3)",
@@ -107,7 +107,7 @@
       "A": [
         {
           "label": "H-M-data-analysis 재개 여부 결정",
-          "note": "근거: 마지막 커밋 2026-08-03 — 135일 멈춤",
+          "note": "근거: 마지막 커밋 2026-08-03 — 136일 멈춤",
           "question": "이 저장소를 계속 갈 것인가, 아카이브할 것인가",
           "tags": "저장소 상태",
           "source": "git log -1 (fdcf469)",
@@ -123,9 +123,9 @@
       "project": {
         "name": "fc-barcelona-dashboard",
         "remote": "https://github.com/robinho0329/fc-barcelona-dashboard",
-        "commit": "3adfc12",
-        "last_commit": "2026-12-16T11:03:56Z",
-        "clone": "git clone https://github.com/robinho0329/fc-barcelona-dashboard && git checkout 3adfc12"
+        "commit": "bc79f7b",
+        "last_commit": "2026-12-17T04:44:57Z",
+        "clone": "git clone https://github.com/robinho0329/fc-barcelona-dashboard && git checkout bc79f7b"
       },
       "A": [],
       "B": [
@@ -208,7 +208,7 @@
   "A": [
     {
       "label": "EPL-scouting-report-dashboard-project 재개 여부 결정",
-      "note": "근거: 마지막 커밋 2026-08-19 — 119일 멈춤",
+      "note": "근거: 마지막 커밋 2026-08-19 — 120일 멈춤",
       "question": "이 저장소를 계속 갈 것인가, 아카이브할 것인가",
       "tags": "저장소 상태",
       "source": "git log -1 (76e92f3)",
