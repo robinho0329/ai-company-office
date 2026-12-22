@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T11:29:56+09:00",
+  "generated": "2026-12-22T13:05:18+09:00",
   "scanned_repos": [
     "EPL-scouting-report-dashboard-project",
     "H-M-data-analysis",
@@ -52,7 +52,7 @@
       "A": [
         {
           "label": "EPL-scouting-report-dashboard-project 재개 여부 결정",
-          "note": "근거: 마지막 커밋 2026-08-19 — 123일 멈춤",
+          "note": "근거: 마지막 커밋 2026-08-19 — 124일 멈춤",
           "question": "이 저장소를 계속 갈 것인가, 아카이브할 것인가",
           "tags": "저장소 상태",
           "source": "git log -1 (76e92f3)",
@@ -107,7 +107,7 @@
       "A": [
         {
           "label": "H-M-data-analysis 재개 여부 결정",
-          "note": "근거: 마지막 커밋 2026-08-03 — 139일 멈춤",
+          "note": "근거: 마지막 커밋 2026-08-03 — 140일 멈춤",
           "question": "이 저장소를 계속 갈 것인가, 아카이브할 것인가",
           "tags": "저장소 상태",
           "source": "git log -1 (fdcf469)",
@@ -123,9 +123,9 @@
       "project": {
         "name": "fc-barcelona-dashboard",
         "remote": "https://github.com/robinho0329/fc-barcelona-dashboard",
-        "commit": "41e2133",
-        "last_commit": "2026-12-20T03:45:42Z",
-        "clone": "git clone https://github.com/robinho0329/fc-barcelona-dashboard && git checkout 41e2133"
+        "commit": "c5f953e",
+        "last_commit": "2026-12-21T04:05:07Z",
+        "clone": "git clone https://github.com/robinho0329/fc-barcelona-dashboard && git checkout c5f953e"
       },
       "A": [],
       "B": [
@@ -175,7 +175,7 @@
       "A": [
         {
           "label": "hanwha-eagles-dashboard 재개 여부 결정",
-          "note": "근거: 마지막 커밋 2026-08-21 — 121일 멈춤",
+          "note": "근거: 마지막 커밋 2026-08-21 — 123일 멈춤",
           "question": "이 저장소를 계속 갈 것인가, 아카이브할 것인가",
           "tags": "저장소 상태",
           "source": "git log -1 (e43757d)",
@@ -208,7 +208,7 @@
   "A": [
     {
       "label": "EPL-scouting-report-dashboard-project 재개 여부 결정",
-      "note": "근거: 마지막 커밋 2026-08-19 — 123일 멈춤",
+      "note": "근거: 마지막 커밋 2026-08-19 — 124일 멈춤",
       "question": "이 저장소를 계속 갈 것인가, 아카이브할 것인가",
       "tags": "저장소 상태",
       "source": "git log -1 (76e92f3)",
